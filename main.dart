@@ -8,4 +8,5 @@ print ('sad');
 print ('samy');
 
   //Q3
+  print ('ali eldek');
 }
