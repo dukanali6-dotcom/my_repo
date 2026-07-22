@@ -72,7 +72,7 @@
 //   print(swapTwoNumbers(10, 20)); 
 // }
 
-//5
+//Q5
 // int countWords(String sentence) {
   
 //   String cleanSentence = sentence.trim();
@@ -94,7 +94,7 @@
 //   print(countWords(mySentence)); 
 // }
 
-//6
+//Q6
 
 // int findMissingNumber(List<int> numbers) {
 
@@ -118,7 +118,7 @@
 //   print(findMissingNumber(myList)); 
 // }
 
-//7
+//Q7
 
 // List<int> removeNegativeNumbers(List<int> numbers) {
   
@@ -165,7 +165,7 @@
   
 // }
 
-//9
+//Q9
 
 // int countCharacter(String word, String targetChar) {
   
@@ -184,7 +184,7 @@
 // }
 
 
-//10
+//Q10
 
 int? findSecondSmallest(List<int> numbers) {
 
